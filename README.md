@@ -8,7 +8,7 @@
 > **Leptos CSR**, compiled to WASM by Trunk, with a Tauri v2 desktop shell.
 > Garden as a Reasoned Knowledge Graph — plants, seasons, climate as nodes. 🌿
 
-[![CI](https://github.com/shahriarhaqueabir/lovelygarden-rs/actions/workflows/build.yml/badge.svg)](https://github.com/shahriarhaqueabir/lovelygarden-rs/actions/workflows/build.yml)
+[![CI](https://github.com/shahriarhaqueabir/Plonts/actions/workflows/build.yml/badge.svg)](https://github.com/shahriarhaqueabir/Plonts/actions/workflows/build.yml)
 [![Rust](https://img.shields.io/badge/Rust-2021_edition-orange?logo=rust&logoColor=white)](https://www.rust-lang.org)
 [![Leptos](https://img.shields.io/badge/Leptos-0.8-blue)](https://leptos.dev)
 [![WASM](https://img.shields.io/badge/WASM-Trunk-yellow)](https://trunkrs.dev)
